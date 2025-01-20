@@ -74,8 +74,7 @@ If you encounter any bugs or issues, please feel free to open an issue on the [[
 ## 🔧 Technologies Used
 
 - HTML, CSS, JavaScript
-- Node.js
-- Express.js
+
 
 Feel free to fork, contribute, and help us rebuild this project into something amazing!
 
